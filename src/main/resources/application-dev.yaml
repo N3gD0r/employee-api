@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/employees
+    username: Dev-Employee
+    password: Dev-Employee-1
+  jpa:
+    hibernate:
+      ddl-auto: update
+server:
+  port: 8080
+logging:
+  level:
+    root: INFO
+    org.n3gd0r.app.employee: DEBUG
+    org.springframework.web: INFO
+    org.hibernate.sql: DEBUG

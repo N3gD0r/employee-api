@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: employee-service
+  mvc:
+    apiversion:
+      use:
+        path-segment: 1
+      default: 1.0
+      detect-supported: true
+server:
+  port: 80

@@ -1,0 +1,20 @@
+services:
+  employee:
+    image: employee:latest
+    restart: always
+    environment:
+      JDBC_URL: ${JDBC_URL}
+      DB_USERNAME: ${DB_DEV_USER}
+      DB_PASSWORD: ${DB_DEV_PASSWD}
+    ports:
+      - "8080:80"
+  database:
+    image: mysql:latest
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWD}
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_DEV_USER}
+      MYSQL_PASSWORD: ${DB_DEV_PASSWD}
+    ports:
+      - "3306:3306"
